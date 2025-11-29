@@ -1,0 +1,78 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.30503.244
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "公共项目", "公共项目", "{B616DEEE-DF47-4BC3-BAA9-D223D221B6EB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "电脑端", "电脑端", "{528DAACD-0030-4435-B208-CEB0771F1E63}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "安卓端", "安卓端", "{A9146056-4560-4FC8-8AA6-903299A7FE26}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Engine", "Engine\Engine.csproj", "{1BD2F152-AB0E-4351-BCF7-9ACC22D66032}"
+EndProject
+#Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Engine_android", "Engine_android\Engine_android.csproj", "{2B5CFE67-D78B-4CCD-A6BB-616BF772C094}"
+#EndProject
+#Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Launch_android", "Launch_android\Launch_android.csproj", "{16D7BCA8-E82F-40B0-9142-78B16FA597BF}"
+#EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EntitySystem", "EntitySystem\EntitySystem.csproj", "{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Survivalcraft", "Survivalcraft\Survivalcraft.csproj", "{8DF9DBBC-F471-406E-A247-B07935723E07}"
+EndProject
+#Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Survivalcraft_android", "Survivalcraft_android\Survivalcraft_android.csproj", "{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8}"
+#EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Test", "Test", "{6F48CB29-CB63-4BF6-9FC3-58A4A4B4DD2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleTest", "ConsoleTest\ConsoleTest.csproj", "{BD74188C-54D3-48C6-A4DB-B7E4B30FB120}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1BD2F152-AB0E-4351-BCF7-9ACC22D66032}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BD2F152-AB0E-4351-BCF7-9ACC22D66032}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BD2F152-AB0E-4351-BCF7-9ACC22D66032}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BD2F152-AB0E-4351-BCF7-9ACC22D66032}.Release|Any CPU.Build.0 = Release|Any CPU
+		#{2B5CFE67-D78B-4CCD-A6BB-616BF772C094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		#{2B5CFE67-D78B-4CCD-A6BB-616BF772C094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		#{2B5CFE67-D78B-4CCD-A6BB-616BF772C094}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		#{2B5CFE67-D78B-4CCD-A6BB-616BF772C094}.Release|Any CPU.Build.0 = Release|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Debug|Any CPU.Deploy.0 = Debug|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Release|Any CPU.Build.0 = Release|Any CPU
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF}.Release|Any CPU.Deploy.0 = Release|Any CPU
+		{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8DF9DBBC-F471-406E-A247-B07935723E07}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8DF9DBBC-F471-406E-A247-B07935723E07}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8DF9DBBC-F471-406E-A247-B07935723E07}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8DF9DBBC-F471-406E-A247-B07935723E07}.Release|Any CPU.Build.0 = Release|Any CPU
+		#{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		#{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		#{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		#{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BD74188C-54D3-48C6-A4DB-B7E4B30FB120}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BD74188C-54D3-48C6-A4DB-B7E4B30FB120}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1BD2F152-AB0E-4351-BCF7-9ACC22D66032} = {528DAACD-0030-4435-B208-CEB0771F1E63}
+		#{2B5CFE67-D78B-4CCD-A6BB-616BF772C094} = {A9146056-4560-4FC8-8AA6-903299A7FE26}
+		#{16D7BCA8-E82F-40B0-9142-78B16FA597BF} = {A9146056-4560-4FC8-8AA6-903299A7FE26}
+		{4CC1004A-3B04-4129-8FFA-B2FEFEF6644C} = {B616DEEE-DF47-4BC3-BAA9-D223D221B6EB}
+		{8DF9DBBC-F471-406E-A247-B07935723E07} = {528DAACD-0030-4435-B208-CEB0771F1E63}
+		#{8F0CB2A0-6F8C-4BB2-BDD2-EBAEBBC122B8} = {A9146056-4560-4FC8-8AA6-903299A7FE26}
+		{BD74188C-54D3-48C6-A4DB-B7E4B30FB120} = {6F48CB29-CB63-4BF6-9FC3-58A4A4B4DD2F}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F3B94A30-8A32-415E-BF3C-0B94F6F144C0}
+	EndGlobalSection
+EndGlobal
